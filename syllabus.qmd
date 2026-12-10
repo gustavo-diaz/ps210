@@ -26,7 +26,7 @@ fontsize: 12pt
 *Instructor:* Gustavo Diaz (#link("gustavo.diaz@northwestern.edu")) \
 *Lecture:* Tuesday/Thursday 9:30am -- 10:50am, University Hall 122 \
 *Canvas:* #link("https://canvas.northwestern.edu/courses/266038") \
-*Student Hours:* Tuesday 2:00 -- 4:00pm, 2001 Sheridan Rd., room 3152
+*Student Hours:* Wednesday 10:00am -- 12:00pm, 2001 Sheridan Rd., room 3152
 
 *Teaching Assistants*
 - TBD
@@ -149,9 +149,7 @@ During sections, we will engage in additional discussion of the week's material,
 
 # Research Study Participation Requirement
 
-TBD if it stays.
-
-Students enrolled in this course are required to complete a research participation assignment. This will involve taking part in studies conducted by students and faculty from the Department of Political Science, and will include up to 4 hours of research study participation. This will primarily require completing on-line surveys, and in some cases in-person studies at Scott Hall. Students will be able to see how political science studies are conducted and can request information about the studies at the end of the quarter. Students who prefer not to participate in research may opt for an alternative that entails reading a book chapter about political science research and writing a five page reaction paper. The typical chapter is about 20 pages and thus reading it and writing a five-page paper should take approximately four hours. In order to opt for the 5-page paper alternative, please email the lab manager, TBD at <TBD>.
+Students enrolled in this course are required to complete a research participation assignment. This will involve taking part in studies conducted by students and faculty from the Department of Political Science, and will include up to (but no more than) 4 hours of research study participation. This will primarily require completing on-line surveys, and in some cases in-person studies at Scott Hall. Students will be able to see how political science studies are conducted and can request information about the studies at the end of the quarter. **It is possible that no studies are conducted during this quarter. In that case, there is nothing you will need to do.** Students who prefer not to participate in research may opt for an alternative that entails reading a book chapter about political science research and writing a five page reaction paper. The typical chapter is about 20 pages and thus reading it and writing a five-page paper should take approximately four hours. In order to opt for the 5-page paper alternative, please email the lab manager, Ubeydullah Ademi at <UbeydullahAdemi2027@u.northwestern.edu>.
 
 
 
