@@ -1,5 +1,5 @@
 ---
-title: "POLI SCI 210"
+title: "POLI_SCI 210"
 subtitle: "Introduction to Empirical Methods in Political Science"
 date: "Winter 2027"
 date-format: "[W]inter 2027"
@@ -8,7 +8,7 @@ format:
       slide-number: false
       progress: false
       chalkboard: true
-      preview-links: true
+      preview-links: false
       theme: [default, custom.scss]
 ---
 
@@ -39,8 +39,10 @@ format:
 
 . . .
 
-**Follow with:** POLI_SCI 312 -- Statistical Research Methods
+**Follow with:** 
 
+- POLI_SCI 312 -- Statistical Research Methods
+- POLI_SCI 313 -- Experiments in Political Science
 
 
 ## Plan for today
@@ -76,22 +78,22 @@ DISCUSSION SECTIONS START NEXT WEEK
 
 {{< fa envelope >}} <gustavo.diaz@northwestern.edu>  
 
-{{< fa building-columns >}}  Scott Hall 103
+{{< fa building-columns >}}  2001 Sheridan Rd., room 3152
 
-{{< fa calendar-check >}} Tuesdays 2:00 -- 4:00pm
+{{< fa calendar-check >}} Wednesday 10:00am -- 12:00pm
 
 ## Teaching Assistants
 
-{{< fa user >}} [Tanner Bentley](https://polisci.northwestern.edu/people/graduate-students/tanner-bentley.html)
+{{< fa user >}} [Ubeydullah Ademi](https://ubeydullahademi.com)
 
-{{< fa envelope >}} <tannerbentley2029@u.northwestern.edu>  
+{{< fa envelope >}} <UbeydullahAdemi2027@u.northwestern.edu>
 
 
 &nbsp;
 
-{{< fa user >}} [Chloe Bernadaux](https://polisci.northwestern.edu/people/graduate-students/chloe-bernadaux.html)
+{{< fa user >}} [Mikhail Turchenko](https://msturchenko.com)
 
-{{< fa envelope >}} <chloebernadaux2028@u.northwestern.edu>  
+{{< fa envelope >}} <mturchenko@u.northwestern.edu>
 
 
 
@@ -195,25 +197,32 @@ Starting **next week**
 ::: incremental
 - **Halfway rule:** Get 120 points by Feb 12 or get 20 points deduction
 
-- **Collective attendance:** If lecture averages 50% attendance, everyone gets 40 extra points
-
 - **Research study participation requirement**
 :::
 
 ## Planning
 
-320 points total, need 280 for an A
+| **Grade** | **Points** | &nbsp; | **Grade** | **Points** |
+|:---:|:---:|:---:|:---:|:---:|
+| A | $\geq$ 280 | | C+ | 160 |
+| A- | 260 | | C | 140 |
+| B+ | 230 | | C- | 120 |
+| B | 210 | | D | 70 |
+| B- | 190 | | F | $<$ 70 |
+
 
 . . .
 
-~35 points/week to get an A 
+320 points total, need 280 for an A
 
-~30 points/week with collective attendance points
+35 points/week to get an A 
+
+OR 7 weeks of completing all assignments
 
 
 # AI memo example
 
-[m365.cloud.microsoft](https://m365.cloud.microsoft){preview-link="false"}
+[m365.cloud.microsoft](https://m365.cloud.microsoft){target="_blank"}
 
 ## A typical week
 
@@ -276,44 +285,45 @@ Some philosophers may think "Political Science" is an *oxymoron*
 
 Can there be a **SCIENCE** of **POLITICS**?
 
-# [Whiteboard](https://miro.com/app/board/uXjVLxbPeSU=/?share_link_id=628474761690)
+# What is Science?
 
-![](fig/science_board.png){fig-align="center"}
+![](fig/science_qr.png){fig-align="center"}
 
 ---
 
 ```{=html}
-<iframe width="1000" height="800" src="https://miro.com/app/live-embed/uXjVLxbPeSU=/?moveToViewport=-1253,-996,2602,1355&embedId=980138490683" frameborder="0" scrolling="no" allow="fullscreen; clipboard-read; clipboard-write" allowfullscreen></iframe>
+<div class="padlet-embed" style="width:1080px;height:720px; border:1px solid rgba(0,0,0,0.1);border-radius:2px;box-sizing:border-box;overflow:hidden;position:relative;max-width:100%;"><p style="padding:0;margin:0;width:100%;height:100%"><iframe src="https://padlet.com/embed/s026ij37b3n2j719lo2l" frameborder="0" allow="camera;microphone;geolocation;display-capture;clipboard-write;clipboard-read" style="width:100%;height:100%;display:block;padding:0;margin:0" allowfullscreen webkitallowfullscreen mozallowfullscreen></iframe></p></div>
 ```
 
 
 
 ## The goal of science
 
-::: incremental
-- **Inference:** Use *what we know* to learn about *what we do not know*
+:::: {.columns}
 
-- **Key:** Try to prove ourselves wrong, even if we believe we are right (*falsification*)
+:::{.column width="50%"}
+
+![](fig/wrongness.jpg)
+
 :::
 
----
+:::{.column width="50%"}
+- **Inference:** Use *what we know* to learn about *what we do not know*
 
-![](fig/wrongness.jpg){width="60%" fig-align="center"}
+- **Key:** Try to prove ourselves wrong, even if we believe we are right
+:::
+
+::::
 
 ::: aside
 [{{< fa brands instagram >}} @nathanwpylestrangeplanet](https://www.instagram.com/p/B9tzu1yl476/?utm_source=ig_web_button_share_sheet&igsh=M2M0Y2JmOTAyOA==){preview-link="false"} 
 :::
 
-## The goal of science
-
-
-- **Inference:** Use *what we know* to learn about *what we do not know*
-
-- **Key:** Try to prove ourselves wrong, even if we believe we are right (*falsification*)
-
 . . .
 
+::: {style="text-align: right"}
 Scientific statements are **falsifiable**
+:::
 
 
 
