@@ -156,7 +156,7 @@ Registration questions or problems? Contact Undergraduate Program Coordinator: <
 <https://nulib-oer.github.io/empirical-methods-polisci/>
 :::
 
-## Canvas [{{< fa link >}}](https://canvas.northwestern.edu/courses/251378){preview-link="false"}
+## Canvas [{{< fa link >}}](https://canvas.northwestern.edu/courses/266038){preview-link="false"}
 
 ::: incremental
 
@@ -173,7 +173,7 @@ Registration questions or problems? Contact Undergraduate Program Coordinator: <
 :::
 
 ::: aside
-[canvas.northwestern.edu/courses/251378](https://canvas.northwestern.edu/courses/251378){preview-link="false"}
+[canvas.northwestern.edu/courses/266038](https://canvas.northwestern.edu/courses/266038){preview-link="false"}
 :::
 
 
